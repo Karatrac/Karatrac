@@ -65,14 +65,14 @@ and mobile development.
 
 ---
 
-## 📊 GitHub activity
+## 📊 GitHub Statistics
 
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Karatrac&show_icons=true&theme=tokyonight&hide_border=true">
-    <img width="80%" src="https://github-readme-stats.vercel.app/api?username=Karatrac&show_icons=true&theme=default&hide_border=true" alt="GitHub statistics">
-  </picture>
+  <img height="180" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img height="180" src="./profile/languages.svg" alt="Top Languages" />
+
+  <p><a href="https://github.com/Karatrac?tab=overview">View my GitHub activity</a></p>
 
 </div>
 
